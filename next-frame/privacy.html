@@ -5,18 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · Next Frame Video Studio</title>
 <meta name="description" content="How Next Frame Video Studio uses, stores and protects Google (YouTube) and Facebook account data.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='6' width='26' height='20' rx='5' fill='%2307050d' stroke='%23ff2e96' stroke-width='3'/%3E%3Cpath d='M13 11v10l8-5z' fill='%2328e2ff'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0c0b14">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="logo.png">
 <style>
   :root {
-    --bg: #07050d;
-    --panel: #110d1c;
-    --line: #2a2240;
-    --text: #ece9f5;
-    --muted: #a7a1b8;
-    --pink: #ff2e96;
-    --pink-text: #ff6cb6;
-    --cyan: #28e2ff;
-    --violet: #8b2cff;
+    --bg: #0c0b14;
+    --panel: #13121d;
+    --line: #262534;
+    --text: #ffffff;
+    --soft: #dcdae6;
+    --muted: #a8a3b8;
+    --cyan: #3ce7ff;
+    --teal: #2b9aad;
+    --deep: #1d5866;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
@@ -24,41 +26,33 @@
     margin: 0;
     color: var(--text);
     background:
-      radial-gradient(900px 500px at 85% -10%, rgba(139, 44, 255, 0.18), transparent 60%),
+      radial-gradient(900px 480px at 80% -12%, rgba(60, 231, 255, 0.08), transparent 62%),
       var(--bg);
     font: 17px/1.7 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     min-height: 100vh;
   }
-  a { color: var(--pink-text); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  a { color: var(--cyan); text-underline-offset: 3px; overflow-wrap: anywhere; }
   a:hover { color: #fff; }
   a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; border-radius: 4px; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 24px 56px; }
-  header { display: flex; align-items: center; gap: 12px; }
-  header a { display: flex; align-items: center; gap: 12px; color: var(--text); text-decoration: none; }
-  .mark {
-    width: 40px; height: 30px; flex: none; border-radius: 8px; position: relative;
-    border: 3px solid var(--pink); box-shadow: 0 0 18px rgba(255, 46, 150, 0.45);
-  }
-  .mark::after {
-    content: ""; position: absolute; left: 13px; top: 6px;
-    border-left: 11px solid var(--cyan); border-top: 6px solid transparent; border-bottom: 6px solid transparent;
-  }
-  .brand { font-weight: 900; letter-spacing: 0.16em; text-transform: uppercase; font-size: 15px; }
-  .brand span { color: var(--muted); font-weight: 600; letter-spacing: 0.08em; margin-left: 6px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 24px 56px; }
+  header a { display: inline-flex; align-items: center; gap: 12px; color: var(--text); text-decoration: none; }
+  header img { width: 38px; height: 38px; border-radius: 10px; display: block; box-shadow: 0 0 0 1px var(--line); }
+  .brand { font-weight: 800; font-size: 17px; letter-spacing: -0.01em; }
+  .brand span { color: var(--muted); font-weight: 600; margin-left: 4px; }
   h1 { font-size: clamp(32px, 5vw, 44px); line-height: 1.1; margin: 52px 0 8px; letter-spacing: -0.02em; }
   .updated { color: var(--muted); margin: 0 0 28px; }
   h2 { font-size: 21px; margin: 40px 0 10px; letter-spacing: -0.01em; }
-  p, li { color: #d9d4e6; }
+  p, li { color: var(--soft); }
   ul { padding-left: 22px; }
   li { margin: 6px 0; }
   code {
     font: 14px/1.4 ui-monospace, "Cascadia Code", Consolas, monospace; color: var(--cyan);
-    background: rgba(40, 226, 255, 0.08); border: 1px solid rgba(40, 226, 255, 0.2); border-radius: 6px; padding: 1px 6px;
+    background: rgba(60, 231, 255, 0.07); border: 1px solid rgba(60, 231, 255, 0.22); border-radius: 6px; padding: 1px 6px;
     overflow-wrap: anywhere;
   }
   .summary {
     margin: 0; padding: 18px 20px; border-radius: 14px; background: var(--panel); border: 1px solid var(--line);
-    border-left: 4px solid var(--pink);
+    border-left: 4px solid var(--cyan);
   }
   .summary p { margin: 0; color: var(--text); }
   footer {
@@ -71,7 +65,7 @@
 <body>
 <div class="wrap">
   <header>
-    <a href="./"><span class="mark" aria-hidden="true"></span><span class="brand">Next Frame <span>Video Studio</span></span></a>
+    <a href="./"><img src="icon.png" width="38" height="38" alt=""><span class="brand">Next Frame <span>Video Studio</span></span></a>
   </header>
 
   <main>
