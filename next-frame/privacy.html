@@ -90,15 +90,20 @@
       <li><b>Upload videos</b> (<code>youtube.upload</code>). The app uses this to upload videos the owner has
         approved, with the title, description, tags, privacy setting and AI-content label the owner sees before
         posting.</li>
-      <li><b>View the YouTube account</b> (<code>youtube.readonly</code>). The app uses this only to read the
-        connected channel's name and ID, so it can show which channel is connected and upload to the right one.</li>
+      <li><b>View the YouTube account</b> (<code>youtube.readonly</code>). The app uses this to read the
+        connected channel's name and ID, so it can show which channel is connected and upload to the right one, and
+        to read the view, like and comment counts of the videos the app itself posted, so the owner can see how
+        they are doing.</li>
     </ul>
-    <p>The app doesn't read comments, subscribers, analytics, other people's videos, or any other account's data.</p>
+    <p>The app doesn't read the text of comments, subscribers, YouTube Analytics reports, other people's videos, or
+      any other account's data.</p>
 
     <h2>Facebook data</h2>
     <p>When the owner connects a Facebook Page, the app reads the list of Pages the owner manages to find the right
       Page. After that, it uses that Page's access token to read the Page's name and link, so it can show which Page
-      is connected, and to post videos the owner has approved to that Page.</p>
+      is connected, and to post videos the owner has approved to that Page. For the videos the app itself posted, it
+      also reads their view counts, average watch time and reaction counts, so the owner can see how they are
+      doing.</p>
 
     <h2>Where the data is kept</h2>
     <ul>
@@ -107,18 +112,25 @@
         aren't kept on any server or in any database.</li>
       <li>Short-lived access tokens are kept only in memory, while the app is using them. Temporary sign-in tokens
         are deleted once a connection is made.</li>
-      <li>The keys are sent only to Google or Facebook, when the app signs in or uploads.</li>
+      <li>The keys are sent only to Google or Facebook, when the app signs in, uploads or reads those counts.</li>
+      <li>The counts of the owner's posted videos are kept in a file on the owner's own computer and shown in the
+        app. They leave that computer in one case only, described under Sharing.</li>
     </ul>
 
     <h2>Sharing</h2>
-    <p>The app doesn't sell, rent, share or transfer Google or Facebook user data to anyone. It doesn't use that
-      data for advertising, and no person reads it. Next Frame Video Studio's use and transfer of information received
+    <p>The app doesn't sell or rent Google or Facebook user data, and it doesn't use that data for advertising. It
+      shares it in one case only: when the owner has turned on the setting for it, the titles of the owner's own
+      posted videos and their view counts are sent to Anthropic (Claude) together with the request for new video
+      ideas, so the ideas suggested to the owner take into account what the channel's viewers watched. Nothing else
+      is sent: no keys or tokens, no channel or Page details, and no data about viewers. The owner can turn this off
+      in the app's settings file, and the counts then stay on the owner's computer. Next Frame Video Studio's use and transfer of information received
       from Google APIs will adhere to the
       <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data
       Policy</a>, including the Limited Use requirements.</p>
     <p>To make videos, the app uses some other services: Anthropic (Claude) for research and scripts, ElevenLabs for
       the voice, fal.ai for illustrations, and Pixabay or Pexels for stock footage. They receive video topics, scripts
-      and picture descriptions, never Google or Facebook account data.</p>
+      and picture descriptions. Apart from the view counts described above, which go to Anthropic only, they never
+      receive Google or Facebook data.</p>
 
     <h2>Removing access and deleting data</h2>
     <ul>
