@@ -70,7 +70,7 @@
 
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 16 December 2026</p>
+    <p class="updated">Last updated: 26 December 2026</p>
 
     <div class="summary">
       <p>Next Frame Video Studio ("the app") is a private tool that only its owner uses, on their own computer. It
@@ -84,26 +84,33 @@
       the public, and it doesn't collect data about viewers or anyone else.</p>
 
     <h2>Google and YouTube data</h2>
-    <p>The app uses YouTube API Services. When the owner connects a YouTube channel, Google asks them to allow two
+    <p>The app uses YouTube API Services. When the owner connects a YouTube channel, Google asks them to allow three
       permissions:</p>
     <ul>
       <li><b>Upload videos</b> (<code>youtube.upload</code>). The app uses this to upload videos the owner has
         approved, with the title, description, tags, privacy setting and AI-content label the owner sees before
         posting.</li>
       <li><b>View the YouTube account</b> (<code>youtube.readonly</code>). The app uses this to read the
-        connected channel's name and ID, so it can show which channel is connected and upload to the right one, and
-        to read the view, like and comment counts of the videos the app itself posted, so the owner can see how
-        they are doing.</li>
+        connected channel's name and ID, so it can show which channel is connected and upload to the right one. It
+        also reads the view, like and comment counts, the length and the privacy setting of the videos the app itself
+        posted, and how many subscribers the channel has (the number only, never who they are), so the owner can see
+        how they are doing and how far the channel is from YouTube's earning requirements.</li>
+      <li><b>Manage YouTube videos</b> (<code>youtube.force-ssl</code>). The app uses this only when the owner
+        presses Delete from YouTube or Change title on a video the app itself posted: it then deletes that one video,
+        or gives it the new title the owner typed (its description, tags and category are sent back unchanged). It
+        doesn't use this permission for anything else: it doesn't change or delete other videos, and it doesn't read,
+        write or delete comments, ratings or captions.</li>
     </ul>
-    <p>The app doesn't read the text of comments, subscribers, YouTube Analytics reports, other people's videos, or
-      any other account's data.</p>
+    <p>The app doesn't read the text of comments, who the subscribers are, YouTube Analytics reports, other people's
+      videos, or any other account's data.</p>
 
     <h2>Facebook data</h2>
     <p>When the owner connects a Facebook Page, the app reads the list of Pages the owner manages to find the right
       Page. After that, it uses that Page's access token to read the Page's name and link, so it can show which Page
       is connected, and to post videos the owner has approved to that Page. For the videos the app itself posted, it
       also reads their view counts, average watch time and reaction counts, so the owner can see how they are
-      doing.</p>
+      doing. Only when the owner presses Delete from Facebook or Change title on one of those videos, it deletes that
+      video from the Page or gives it the owner's new title.</p>
 
     <h2>Where the data is kept</h2>
     <ul>
@@ -113,8 +120,9 @@
       <li>Short-lived access tokens are kept only in memory, while the app is using them. Temporary sign-in tokens
         are deleted once a connection is made.</li>
       <li>The keys are sent only to Google or Facebook, when the app signs in, uploads or reads those counts.</li>
-      <li>The counts of the owner's posted videos are kept in a file on the owner's own computer and shown in the
-        app. They leave that computer in one case only, described under Sharing.</li>
+      <li>The counts of the owner's posted videos and the channel's number of subscribers are kept in a file on the
+        owner's own computer and shown in the app. The number of subscribers never leaves that computer; the view
+        counts do in one case only, described under Sharing.</li>
     </ul>
 
     <h2>Sharing</h2>
